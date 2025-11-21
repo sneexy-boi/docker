@@ -25,7 +25,7 @@ jobs:
         steps:
             # Checkout push-to-registry action GitHub repository
             - name: git clone
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
 
             - name: steal environment variables
               run: echo "IMAGE_NAME=$(echo ${{ matrix.dockerfile }} | cut -d . -f 1 | cut -d '/' -f 1)" >> $GITHUB_ENV
